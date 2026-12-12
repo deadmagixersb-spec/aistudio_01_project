@@ -1,0 +1,8 @@
+{
+  "name": "FoldSort",
+  "description": "Consolidate files from multiple folders into one organized folder or ZIP archive sorted by file type, date, and size.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
